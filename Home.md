@@ -8,7 +8,7 @@ The Split-It-App would help users organize the expenses incurred in a group tour
 
 ### MVP
 
-Users should be able to login to their account and add a trip on the home page. They would add the trip name, add their friend's name and then can add expenses as they happen. After every expense added, the app would calculate how much each one owes to another.
+Users should be able to login to their account and add a trip from the Dashboard page. They would add the trip name, add their friend's name and then can add expenses as they happen. After every expense added, the app would calculate how much each one owes to another.
 
 ### App Requirement:
 
@@ -28,7 +28,7 @@ Users should be able to login to their account and add a trip on the home page. 
 **User's Dashboard**
 
 * Logo at the top left
-* Login/Sign-up button at top right
+* User's name
 * A single button "Add new Trip"
 * List of the trip which was added previously
 
@@ -37,4 +37,9 @@ Users should be able to login to their account and add a trip on the home page. 
 * OK button to add a new trip
 * cancel button to cancel and return to the user's dashboard
  
+**When the user clicks on the existing/newly added trip**
+
+* Logo at the top left
+* User's name
+*  
 
