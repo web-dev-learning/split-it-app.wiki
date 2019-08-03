@@ -41,5 +41,16 @@ Users should be able to login to their account and add a trip from the Dashboard
 
 * Logo at the top left
 * User's name
-* A list of 
+* A list with 3 headings > Person, Expenses, Settle-it
+* A button "Add New Expense"
+
+
+**When the user clicks on the existing/newly added trip**
+
+* Logo at the top left
+* User's name
+* A list with 3 headings > Person, Expenses, Settle-it
+* A button "Add New Expense"
+
+
 
