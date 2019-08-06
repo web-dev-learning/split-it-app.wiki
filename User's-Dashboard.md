@@ -2,4 +2,4 @@
 * A list of trips saved by the user
 * A button to add a new trip
 
-Component name: UserDashboard.js
+Component name: **UserDashboard.js**
