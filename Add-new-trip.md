@@ -6,4 +6,5 @@ This page would consist of a form with different text-field inputs mentioned bel
 
 * Name your trip (text field)
 * Add your name (text field)
-* 
+* A link "add your friends". Clicking the link would dynamically generate a text-field box to add a name.
+* Submit button
