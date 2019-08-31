@@ -1,4 +1,4 @@
-* header with logo on the left side and login/sign up buttons on the right
+* header with logo on the left side and logged in user's info on the right.
 * A list of trips saved by the user
 * A button to add a new trip
 
